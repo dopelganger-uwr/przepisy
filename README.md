@@ -1,2 +1,2 @@
-# przepisy
-Naleśniki: mąka, mleko, jajka.
+#przepisy
+naleśniki: mąka, mleko, jajka, olej.
